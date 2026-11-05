@@ -5,16 +5,17 @@ Uploaders: Alf Gaida <agaida@siduction.org>,
            ChangZhuo Chen (陳昌倬) <czchen@debian.org>,
            Andrew Lee (李健秋) <ajqlee@debian.org>
 Section: graphics
-Build-Depends: debhelper-compat (= 13),
+Build-Depends: debhelper-compat (= 14),
+               dh-sequence-single-binary,
+               layer-shell-qt (>= 6.0.0),
                libkf6windowsystem-dev (>= 6.0.0),
+               liblayershellqtinterface-dev (>= 6.0.0),
                libqt6xdg-dev (>= 4.5.0),
                libx11-xcb-dev,
                libxcb-xfixes0-dev,
                lxqt-build-tools (>= 2.5.0),
-               layer-shell-qt (>= 6.0.0),
-               liblayershellqtinterface-dev (>= 6.0.0),
-               qt6-wayland-dev (>= 6.6.0),
                qt6-base-private-dev (>= 6.6.0),
+               qt6-wayland-dev (>= 6.6.0),
                qt6-wayland-private-dev (>= 6.6.0)
 Standards-Version: 4.7.4
 Vcs-Browser: https://salsa.debian.org/lxqt-team/screengrab
@@ -23,7 +24,6 @@ Homepage: https://github.com/lxqt/screengrab
 
 Package: screengrab
 Architecture: any
-Depends: ${misc:Depends}, ${shlibs:Depends}
 Description: Crossplatform tool for getting screenshots
  Screengrab working in Linux and Windows. The program uses Qt and is
  independent of any desktop environment.
