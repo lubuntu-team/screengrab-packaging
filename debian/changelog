@@ -1,4 +1,4 @@
-nscreengrab (3.3.0-0ubuntu1) tenacious; urgency=medium
+screengrab (3.3.0-0ubuntu1) tenacious; urgency=medium
 
   * New upstream release.
   * Update build dependencies.
