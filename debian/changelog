@@ -6,6 +6,12 @@ screengrab (3.3.0-0ubuntu1) tenacious; urgency=medium
 
  -- Simon Quigley <tsimonq2@debian.org>  Wed, 04 Nov 2026 21:46:59 -0600
 
+screengrab (3.2.0-0ubuntu2) stonking; urgency=medium
+
+  * No-change rebuild for Qt 6.11.2 private ABI.
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 10 Sep 2026 11:57:27 +0200
+
 screengrab (3.2.0-0ubuntu1) stonking; urgency=medium
 
   [ Simon Quigley ]
